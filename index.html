@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario Interactivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Sistema de Inventario</h1>
+
+    <section class="card">
+
+        <h2>PRODUCTOS</h2>
+
+        <section class="form-grid">
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" placeholder="Ingrese el producto">
+
+            <label for="producto">Productos Disponibles:</label>
+
+            <select id="producto">
+                <option>Cuaderno</option>
+                <option>Lápiz</option>
+                <option>Borrador</option>
+                <option>Regla</option>
+                <option>Marcador</option>
+                <option>Tijeras</option>
+                <option>Pegante</option>
+                <option>Sacapuntas</option>
+                <option>Cartulina</option>
+                <option>Libreta</option>
+                <option>Agenda</option>
+                <option>Calculadora</option>
+                <option>Corrector</option>
+                <option>Memoria USB</option>
+                <option>Mouse</option>
+                <option>Cargador</option>
+                <option>Audífonos</option>
+                <option>Portaminas</option>
+                <option>Papel Block</option>
+                <option>Grapadora</option>
+            </select>
+
+            <label for="cantidad">Cantidad:</label>
+            <input type="number" id="cantidad" min="1">
+
+            <label for="precio">Precio Unitario:</label>
+            <input type="number" id="precio" min="0">
+
+            <button id="btnAgregar" class="btn-form">
+                Agregar Producto
+            </button>
+
+        </section>
+
+        <h2>Galería de Productos</h2>
+
+        <div class="galeria">
+            <img src="cuaderno.jpg" alt="Cuaderno">
+            <img src="lapiz.jpg" alt="Lápiz">
+            <img src="borrador.jpg" alt="Borrador">
+            <img src="regla.jpg" alt="Regla">
+            <img src="marcador.jpg" alt="Marcador">
+            <img src="tijeras.jpg" alt="Tijeras">
+            <img src="pegante.jpg" alt="Pegante">
+            <img src="tajalapiz.jpg" alt="Sacapuntas">
+            <img src="cartulina.jpg" alt="Cartulina">
+            <img src="libreta.jpg" alt="Libreta">
+            <img src="agenda.jpg" alt="Agenda">
+            <img src="calculadora.jpg" alt="Calculadora">
+            <img src="corrector.jpg" alt="Corrector">
+            <img src="memoria.jpg" alt="Memoria USB">
+            <img src="mouse.jpg" alt="Mouse">
+            <img src="Cargador.jpg" alt="Cargador">
+            <img src="audifonos.jpg" alt="Audífonos">
+            <img src="portaminas.jpg" alt="Portaminas">
+            <img src="block.jpg" alt="Papel Block">
+            <img src="grapadora.jpg" alt="Grapadora">
+        </div>
+
+    </section>
+
+    <section class="card">
+
+        <table id="tabla">
+
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Precio</th>
+                    <th>Total</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+            </tbody>
+
+        </table>
+
+        <section class="total" id="totalGeneral">
+            Total General: $0
+        </section>
+
+    </section>
+
+    <script src="codigo.js"></script>
+
+</body>
+
+</html>
